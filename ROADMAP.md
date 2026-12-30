@@ -47,3 +47,9 @@ Ayudar a descubrir temas, documentarlos y escribir temarios y guiones.
 ![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
 
 Valorar Tauri si la terminal se queda corta.
+
+### 4. Quitar fallos marcados con una palmada
+
+![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
+
+Filmora quita los silencios y crea el SRT. El programa busca las palmadas, propone los cortes y ajusta el SRT. Decidir si hace falta cuando Alberto grabe con el nuevo método. El Brief excluye ahora el corte de la toma.
