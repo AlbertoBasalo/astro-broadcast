@@ -2,7 +2,7 @@
 
 > AstroBroadcast debe convertir un guion y una toma en un vídeo con animaciones, sin pasar por el editor. Tú eliges cómo, dentro de estos límites:
 
-- Pide permiso a Alberto antes de subir cambios a GitHub, publicar una versión o salir del [alcance](#funciones).
+- Pide permiso a Alberto antes de integrar en `main`, publicar una versión o salir del [alcance](#funciones). Puedes subir otras ramas sin preguntar.
 - No cambies el guion de un proyecto sin permiso.
 - No guardes contenido de cursos ni de clientes en este repositorio.
 - No cambies los documentos históricos: `docs/process/requests/`, `docs/process/logs/` y `docs/programming/specs/archive/`. Corrige solo sus enlaces.

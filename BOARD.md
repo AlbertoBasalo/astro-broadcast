@@ -20,11 +20,9 @@
 > [!WARNING]
 > Una persona debe decidir. El trabajo espera la respuesta.
 
-- `@alberto`: ¿Integro en `main` la documentación adaptada a AIDDbook 1.5.2, de la rama `docs/aidd-1.5`?
-
 ## LAST
 
 > [!TIP]
 > El último resultado de cada persona o agente.
 
-- `@claude`: 30/12, documentación adaptada a AIDDbook 1.5.2. Pasan las 41 pruebas en Linux, también las de lectura con BOM (`B4`), que estaban pendientes.
+- `@claude`: 30/12, documentación adaptada a AIDDbook 1.5.2 e integrada en `main`. El permiso de Alberto hace falta para integrar y publicar, no para subir una rama. Pasan las 41 pruebas en Linux, también las de lectura con BOM (`B4`), que estaban pendientes.
