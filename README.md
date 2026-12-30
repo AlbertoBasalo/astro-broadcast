@@ -42,4 +42,4 @@ AstroBroadcast es el programa. Cada vídeo o curso es un proyecto aparte, en su 
 
 ---
 
-Hecho por [Alberto Basalo](https://albertobasalo.dev) · [Repositorio](https://github.com/AlbertoBasalo/astro-board) · Documentado con [AIDD](https://aiddlabs.github.io/AIDDbook/)
+Hecho por [Alberto Basalo](https://albertobasalo.dev) · [Repositorio](https://github.com/AlbertoBasalo/astro-broadcast) · Documentado con [AIDD](https://aiddlabs.github.io/AIDDbook/)
