@@ -1,5 +1,5 @@
 # language: es
-# Alcance: [Brief](../product.brief.md#alcance)
+# Alcance: [Funciones](../../../AGENTS.md#funciones)
 @F0001
 Característica: Crear proyectos de vídeo
   Como autor de vídeos formativos

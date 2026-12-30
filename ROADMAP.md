@@ -1,55 +1,39 @@
 # AstroBroadcast — Roadmap
 
-> Objetivos para producir vídeos formativos con menos trabajo de montaje.
-
-> [!NOTE]
-> Los horizontes indican confianza, no fechas. En cada uno, el objetivo 1 tiene la prioridad más alta.
+> Objetivos para producir vídeos formativos con menos trabajo de montaje. Un objetivo cumplido sale de aquí y su resultado pasa a [CHANGELOG](CHANGELOG.md).
 
 ## Ahora
 
+> [!IMPORTANT]
+> Trabajamos en estos objetivos. El 1 tiene la prioridad más alta.
+
 ### 1. Piloto
 
-![Estado: en curso](https://img.shields.io/badge/estado-en_curso-blue) ![Confianza: alta](https://img.shields.io/badge/confianza-alta-brightgreen)
+Generar el vídeo de introducción a SDD con una toma real.
 
-- Capacidad: generar el vídeo de introducción a SDD con una toma real.
-- Medida de éxito: Alberto obtiene el vídeo final sin abrir de nuevo el editor.
+- **Medida:** Alberto obtiene el vídeo final sin abrir de nuevo el editor.
 
 ## Próximamente
 
+> [!NOTE]
+> Objetivos previstos. Antes hay que responder una duda.
+
 ### 1. Demos de pantalla
 
-![Estado: por estudiar](https://img.shields.io/badge/estado-por_estudiar-lightgrey) ![Confianza: media](https://img.shields.io/badge/confianza-media-yellow)
+Añadir resaltados y rótulos a una demo ya grabada, según la [S0003](docs/programming/specs/S0003.demos.spec.md).
 
-Añadir resaltados y rótulos a una demo ya grabada, según el [ADR 7](docs/programming/ADR.md).
+- **Duda:** ¿se encuentran las frases clave en una demo real con el SRT de Filmora?
 
 ### 2. Cursos
-
-![Estado: por estudiar](https://img.shields.io/badge/estado-por_estudiar-lightgrey) ![Confianza: media](https://img.shields.io/badge/confianza-media-yellow)
 
 Producir el primer curso para un cliente con su tema y varias piezas.
 
 ## A futuro
 
-### 1. Publicación
+> [!TIP]
+> Ideas, no compromisos.
 
-![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
-
-Preparar título, descripción, capítulos y formatos para YouTube, Udemy y clientes.
-
-### 2. Temas y guiones
-
-![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
-
-Ayudar a descubrir temas, documentarlos y escribir temarios y guiones.
-
-### 3. Interfaz de escritorio
-
-![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
-
-Valorar Tauri si la terminal se queda corta.
-
-### 4. Quitar fallos marcados con una palmada
-
-![Estado: idea](https://img.shields.io/badge/estado-idea-lightgrey) ![Confianza: baja](https://img.shields.io/badge/confianza-baja-orange)
-
-Filmora quita los silencios y crea el SRT. El programa busca las palmadas, propone los cortes y ajusta el SRT. Decidir si hace falta cuando Alberto grabe con el nuevo método. El Brief excluye ahora el corte de la toma.
+- **Publicación:** preparar título, descripción, capítulos y formatos para YouTube, Udemy y clientes.
+- **Temas y guiones:** ayudar a descubrir temas, documentarlos y escribir temarios y guiones.
+- **Interfaz de escritorio:** valorar Tauri si la terminal se queda corta.
+- **Quitar fallos marcados con una palmada:** Filmora quita los silencios y crea el SRT. El programa busca las palmadas, propone los cortes y ajusta el SRT. Decidir si hace falta cuando Alberto grabe con el nuevo método. Ahora el corte de la toma está fuera del [alcance](AGENTS.md#funciones).

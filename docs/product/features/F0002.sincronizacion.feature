@@ -1,5 +1,5 @@
 # language: es
-# Alcance: [Brief](../product.brief.md#alcance)
+# Alcance: [Funciones](../../../AGENTS.md#funciones)
 @F0002
 Característica: Sincronizar las animaciones con la voz
   Como presentador

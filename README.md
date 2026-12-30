@@ -1,43 +1,45 @@
 # AstroBroadcast
 
-> Antes se llamaba AstroBoard. La orden `astroboard` y los proyectos anteriores siguen funcionando.
+> Convierte un guion y una toma grabada en un vídeo con animaciones, sin pasar por el editor. Cada animación entra cuando dices su frase.
 
-Convierte un guion y una toma grabada en un vídeo con animaciones, sin pasar por el editor. Cada animación entra cuando dices su frase.
+**Estado:** beta, de uso personal. Consulta [hacia dónde vamos](ROADMAP.md) y [qué hay de nuevo](CHANGELOG.md).
 
-Es una herramienta personal en fase beta. AstroBroadcast es el programa. Cada vídeo o curso es un proyecto aparte, en su propia carpeta y repositorio.
+## Úsalo
 
-## Instalación
+AstroBroadcast es el programa. Cada vídeo o curso es un proyecto aparte, en su propia carpeta y repositorio.
+
+### Primeros pasos
 
 1. Instala [Bun](https://bun.com/docs/installation) y [FFmpeg](https://ffmpeg.org/download.html). En Windows puedes usar `winget install Gyan.FFmpeg`.
-2. Ejecuta estos comandos desde la raíz de este repositorio.
+2. Ejecuta `bun install --frozen-lockfile` y `bun link` en la raíz de este repositorio.
+3. Ejecuta `astrobroadcast nuevo video mi-video` en la carpeta donde quieras el vídeo.
+4. Entra en `mi-video` y ejecuta `astrobroadcast ver`. Comprueba que el navegador muestra el primer título.
 
-```sh
-bun install --frozen-lockfile
-bun link
-```
+### Aprende más
 
-3. Comprueba que `astrobroadcast --version` responde desde otra carpeta. Si ya tenías instalado AstroBoard, repite `bun link`.
+- **Hacer un vídeo:** escribe `guion.md`, elige las animaciones en `visuales.json` y revísalas con `astrobroadcast ver`. Verás tiempos estimados y una silueta.
+- **Añadir tu grabación:** grábate, corta los errores y guarda el vídeo y su SRT en `toma/`.
+- **Obtener el resultado:** ejecuta `astrobroadcast comprobar` y después `astrobroadcast generar`. El vídeo queda en `videos/`.
+- **Hacer un curso:** ejecuta `astrobroadcast nuevo curso mi-curso`, entra en su carpeta y añade cada lección con `astrobroadcast pieza 1.1-intro`.
+- **Conocer cada archivo:** consulta el [formato de proyecto](docs/programming/FORMATO.md).
+- **Ver todas las órdenes:** ejecuta `astrobroadcast --ayuda`.
+- **Venir de AstroBoard:** es el nombre anterior. Repite `bun link` para tener la orden nueva. La orden `astroboard` y tus proyectos siguen funcionando.
 
-## Cómo crear un vídeo
+## Desarróllalo
 
-1. Ejecuta `astrobroadcast nuevo video mi-video`. Para varias lecciones, usa `astrobroadcast nuevo curso mi-curso` y añade piezas con `astrobroadcast pieza 1.1-intro`.
-2. Escribe `guion.md` y elige las animaciones en `visuales.json`.
-3. Ejecuta `astrobroadcast ver` para revisar el montaje con tiempos estimados y una silueta.
-4. Grábate, corta los errores y guarda el vídeo y su SRT en `toma/`.
-5. Ejecuta `astrobroadcast comprobar` y después `astrobroadcast generar`. El resultado queda en `videos/`.
+### Prepáralo
 
-`astrobroadcast --ayuda` muestra todas las órdenes. El [formato de proyecto](docs/programming/programming.blueprint.md#formato-de-proyecto) explica cada archivo.
+1. Instala la versión de Bun que indica `package.json`, y FFmpeg.
+2. Ejecuta `bun install --frozen-lockfile`.
+3. Ejecuta `bun start -- --ayuda` para usar el programa desde el código.
+4. Ejecuta `bun run verify` y comprueba que pasan los tipos y las pruebas.
 
-## Desarrollo
+### Documentos útiles
 
-Ejecuta `bun run verify` para comprobar los tipos y las pruebas.
+- [BOARD](BOARD.md): quién hace qué ahora, personas y agentes. Si tu nombre está en QUESTION, el trabajo te espera.
+- [AGENTS](AGENTS.md): el [producto](AGENTS.md#producto), la [tecnología](AGENTS.md#programación) y [cómo hacemos un cambio](AGENTS.md#proceso).
+- [DESIGN](docs/product/DESIGN.md): el aspecto de los vídeos.
 
-## Documentos del proyecto
+---
 
-- Lee el [Brief](docs/product/product.brief.md) para conocer el alcance.
-- Consulta el [Blueprint](docs/programming/programming.blueprint.md) para entender el diseño del sistema.
-- Sigue el [Playbook](docs/process/process.playbook.md) para hacer un cambio.
-- Las instrucciones para agentes están en [AGENTS.md](AGENTS.md) y las novedades en el [historial](CHANGELOG.md).
-
-> [!TIP]
-> Los objetivos están en el [Roadmap](ROADMAP.md) y el trabajo abierto en las [notas de sesión](docs/process/session.notes.txt).
+Hecho por [Alberto Basalo](https://albertobasalo.dev) · [Repositorio](https://github.com/AlbertoBasalo/astro-board) · Documentado con [AIDD](https://aiddlabs.github.io/AIDDbook/)

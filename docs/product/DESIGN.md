@@ -18,7 +18,7 @@ colors:
 > Los vídeos usan la identidad 2027 de Alberto Basalo, salvo que el proyecto defina otra marca.
 
 La [identidad 2027](https://github.com/AlbertoBasalo/albertobasalo/blob/master/DESIGN.md) es la fuente única. Copia aquí sus cambios. No los crees en este repositorio.
-Los valores están en el [tema por defecto](../../theme/default.json). El [formato de proyecto](../programming/programming.blueprint.md#formato-de-proyecto) explica cómo cambiarlos.
+Los valores están en el [tema por defecto](../../theme/default.json). El [formato de proyecto](../programming/FORMATO.md) explica cómo cambiarlos.
 
 ## Colores
 
@@ -48,7 +48,10 @@ Los archivos y sus licencias están en `theme/fonts/`. No uses Google Fonts.
 ## Formas y composición
 
 - Usa un radio de 16 píxeles y un borde de `line` en las tarjetas. No uses sombras ni degradados.
-- Respeta los tamaños y las zonas libres del [Blueprint](../programming/programming.blueprint.md#añadir-una-plantilla).
+- Usa solo tamaños de texto de 28 píxeles o más.
+- En el plano `recuadro`, deja libre la zona con x mayor de 1440 e y mayor de 580.
+- En el plano `completo`, dibuja solo en la mitad derecha.
+- Toma los colores y las tipografías del tema.
 - Mueve un elemento solo para acompañar a la voz.
 
 ## Símbolo

@@ -1,5 +1,5 @@
 # language: es
-# Alcance: [Brief](../product.brief.md#alcance)
+# Alcance: [Funciones](../../../AGENTS.md#funciones)
 @F0003
 Característica: Generar el vídeo
   Como autor de vídeos formativos
