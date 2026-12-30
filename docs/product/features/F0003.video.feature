@@ -23,7 +23,7 @@ Característica: Generar el vídeo
     Dado un proyecto sin "tema.json"
     Cuando preparo el montaje
     Entonces los colores y las tipografías son los de la identidad 2027
-    Y las tipografías se cargan desde archivos incluidos en AstroBoard
+    Y las tipografías se cargan desde archivos incluidos en AstroBroadcast
 
   @SC0017
   Escenario: Presentar a quien habla
@@ -122,11 +122,11 @@ Característica: Generar el vídeo
   @SC0012
   Escenario: Generar el MP4
     Dada una pieza con su toma
-    Cuando ejecuto "astroboard generar"
+    Cuando ejecuto "astrobroadcast generar"
     Entonces obtengo un vídeo de 1920 × 1080 en "videos" con el sonido de la toma
 
   @SC0013
   Escenario: Generar solo unos bloques
-    Cuando ejecuto "astroboard generar --bloques B5,B6"
+    Cuando ejecuto "astrobroadcast generar --bloques B5,B6"
     Entonces el vídeo contiene solo esos bloques
     Y se guarda con el sufijo "-muestra"

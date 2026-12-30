@@ -7,7 +7,9 @@ import { parseScript } from "./script.ts";
 import { fontName, loadTheme, logoName, readText } from "./theme.ts";
 import { align, estimate, parseSrt } from "./timing.ts";
 
-export type Project = { dir: string; name: string; version: string };
+// Los proyectos creados como AstroBoard conservan su clave y su carpeta, que ya está en su .gitignore.
+const KEYS = ["astrobroadcast", "astroboard"] as const;
+export type Project = { dir: string; name: string; version: string; output: string };
 const NAME = /^[\p{Ll}\p{N}]+(?:[.-][\p{Ll}\p{N}]+)*$/u;
 const json = (path: string) => {
   try { return JSON.parse(readText(path)); }
@@ -19,10 +21,11 @@ export function openProject(from: string): Project {
     const file = join(dir, "proyecto.json");
     if (existsSync(file)) {
       const data = json(file);
-      if (!data.name || !data.astroboard) throw new Error('proyecto.json necesita "name" y "astroboard"');
-      return { dir, name: data.name, version: data.astroboard };
+      const key = KEYS.find((name) => data[name]);
+      if (!data.name || !key) throw new Error('proyecto.json necesita "name" y "astrobroadcast"');
+      return { dir, name: data.name, version: data[key], output: `.${key}` };
     }
-    if (dirname(dir) === dir) throw new Error("No estás dentro de un proyecto de AstroBoard (falta proyecto.json)");
+    if (dirname(dir) === dir) throw new Error("No estás dentro de un proyecto de AstroBroadcast (falta proyecto.json)");
   }
 }
 
@@ -58,8 +61,8 @@ export function createProject(parent: string, kind: "video" | "curso", name: str
   if (!NAME.test(name)) throw new Error("El nombre solo admite minúsculas, números, puntos y guiones");
   const dir = join(parent, name);
   if (existsSync(dir)) throw new Error(`Ya existe la carpeta ${name}`);
-  write(join(dir, "proyecto.json"), JSON.stringify({ name, astroboard: version }, null, 2) + "\n");
-  write(join(dir, ".gitignore"), ".astroboard/\nvideos/\n**/toma/*\n!**/toma/.gitkeep\n");
+  write(join(dir, "proyecto.json"), JSON.stringify({ name, astrobroadcast: version }, null, 2) + "\n");
+  write(join(dir, ".gitignore"), ".astrobroadcast/\nvideos/\n**/toma/*\n!**/toma/.gitkeep\n");
   write(join(dir, ".gitattributes"), "* text=auto eol=lf\n");
   write(join(dir, "AGENTS.md"), projectGuide(name));
   write(join(dir, "CLAUDE.md"), "@AGENTS.md\n");
@@ -90,7 +93,7 @@ export function build(project: Project, dir: string, options: BuildOptions = {})
   const theme = loadTheme(project.dir);
   const result = compose({ name, blocks, timings, visuals, theme, total, hasTake: !!video, ...options });
 
-  const out = join(project.dir, ".astroboard", name), assets = join(out, "assets");
+  const out = join(project.dir, project.output, name), assets = join(out, "assets");
   rmSync(out, { recursive: true, force: true });
   mkdirSync(join(assets, "fonts"), { recursive: true });
   for (const [file, text] of Object.entries(result.files)) write(join(out, file), text);
@@ -118,7 +121,7 @@ function seconds(video: string) {
 
 const projectGuide = (name: string) => `# ${name} — Instrucciones para agentes
 
-> Contenido en vídeo que se genera con AstroBoard.
+> Contenido en vídeo que se genera con AstroBroadcast.
 
 - El guion (\`guion.md\`) manda. No cambies la voz sin la aprobación de Alberto.
 - Cada \`cue\` de \`visuales.json\` es una frase literal de la voz de su bloque. Si cambias la voz, revisa los \`cue\`.
@@ -126,6 +129,6 @@ const projectGuide = (name: string) => `# ${name} — Instrucciones para agentes
 - Un bloque admite una lista de visuales. Se ve uno cada vez y, desde el segundo, cada uno lleva su \`cue\`.
 - La marca del cliente va en \`tema.json\`, en la raíz del proyecto.
 - El vídeo cortado y su SRT van en \`toma/\`. No se suben a Git.
-- No edites \`.astroboard/\` ni \`videos/\`. Se generan.
-- Ejecuta \`astroboard comprobar\` y mira varios fotogramas antes de dar un vídeo por bueno.
+- No edites \`.astrobroadcast/\` ni \`videos/\`. Se generan.
+- Ejecuta \`astrobroadcast comprobar\` y mira varios fotogramas antes de dar un vídeo por bueno.
 `;

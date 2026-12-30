@@ -1,4 +1,4 @@
-# AstroBoard — Roadmap
+# AstroBroadcast — Roadmap
 
 > Objetivos para producir vídeos formativos con menos trabajo de montaje.
 

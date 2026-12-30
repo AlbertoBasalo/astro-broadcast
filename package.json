@@ -1,12 +1,12 @@
 {
-  "name": "astro-board",
+  "name": "astro-broadcast",
   "version": "0.1.0-beta.1",
   "description": "Convierte un guion y una toma grabada en un vídeo con animaciones, sin editor.",
   "author": { "name": "Alberto Basalo", "url": "https://albertobasalo.dev" },
   "private": true,
   "type": "module",
   "packageManager": "bun@1.4.5",
-  "bin": { "astroboard": "src/cli.ts" },
+  "bin": { "astrobroadcast": "src/cli.ts", "astroboard": "src/cli.ts" },
   "scripts": {
     "start": "bun src/cli.ts",
     "verify": "bun check && bun test"

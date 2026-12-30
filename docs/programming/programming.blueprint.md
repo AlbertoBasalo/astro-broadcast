@@ -1,4 +1,4 @@
-# AstroBoard — Blueprint técnico
+# AstroBroadcast — Blueprint técnico
 
 > Una herramienta de terminal en TypeScript convierte cada pieza en una composición HTML que HyperFrames transforma en vídeo.
 
@@ -25,7 +25,7 @@ flowchart LR
   T --> C[compose.ts]
   V[visuales.json] --> P[templates.ts] --> C
   M[tema.json] --> H[theme.ts] --> C
-  C --> O[.astroboard/] --> F[HyperFrames] --> MP4[videos/*.mp4]
+  C --> O[.astrobroadcast/] --> F[HyperFrames] --> MP4[videos/*.mp4]
 ```
 
 - [cli.ts](../../src/cli.ts) interpreta las órdenes y llama a HyperFrames con el propio Bun y sin telemetría.
@@ -55,17 +55,18 @@ Sin SRT, los tiempos se estiman a unas 145 palabras por minuto, con pausas segú
 
 ```text
 curso-sdd/
-├── proyecto.json      nombre (name) y versión de AstroBoard (astroboard)
+├── proyecto.json      nombre (name) y versión de AstroBroadcast (astrobroadcast)
 ├── tema.json          opcional, marca del cliente
 ├── 1.1-intro/         una pieza
 │   ├── guion.md
 │   ├── visuales.json
 │   └── toma/          un .mp4 o .mov y su .srt, fuera de Git
-├── .astroboard/       montaje generado, fuera de Git
+├── .astrobroadcast/   montaje generado, fuera de Git
 └── videos/            resultado, fuera de Git
 ```
 
 Un vídeo suelto guarda `guion.md`, `visuales.json` y `toma/` en la raíz. No hay plantillas propias de un proyecto ni conversión automática entre versiones.
+Un proyecto creado como AstroBoard usa la clave `astroboard` y la carpeta `.astroboard/`. Sigue funcionando sin cambios, según el [ADR 8](ADR.md#adr-8--cambiar-el-nombre-a-astrobroadcast).
 
 - **`guion.md`** — Cada bloque empieza con `## B1. Título`. Su voz está entre `**Voz:**` y `**Visual:**`. El resto es libre.
 - **`visuales.json`** — La clave es el ID del bloque. Un bloque sin entrada muestra solo la toma.
@@ -98,7 +99,7 @@ Las [Features](../product/features/) definen el comportamiento. Aquí van solo l
 
 - Instala con `bun install --frozen-lockfile`.
 - Ejecuta desde el código con `bun start -- <orden>`.
-- Publica la orden `astroboard` en tu equipo con `bun link`.
+- Publica la orden `astrobroadcast` en tu equipo con `bun link`. También instala `astroboard`, el nombre anterior.
 
 ## Verificación
 

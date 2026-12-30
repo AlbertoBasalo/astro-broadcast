@@ -1,6 +1,6 @@
-# AstroBoard — Brief
+# AstroBroadcast — Brief
 
-> AstroBoard ayuda a Alberto Basalo a producir vídeos formativos con animaciones sin montarlos a mano.
+> AstroBroadcast ayuda a Alberto Basalo a producir vídeos formativos con animaciones sin montarlos a mano.
 
 ## Contexto
 
@@ -16,7 +16,7 @@ Añadir animaciones y textos en el editor es lento y se repite en cada vídeo.
 ## Intención del producto
 
 El guion dirige el montaje. Alberto escribe qué dice y qué se ve, se graba y obtiene el vídeo.
-AstroBoard es el programa y cada vídeo o curso es un proyecto independiente.
+AstroBroadcast es el programa y cada vídeo o curso es un proyecto independiente.
 
 ### Medida de éxito
 

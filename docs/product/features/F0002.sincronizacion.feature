@@ -31,7 +31,7 @@ Característica: Sincronizar las animaciones con la voz
   Escenario: Escribir la frase sin tildes ni signos
     Dada la voz "¿Qué pasa si está lleno?"
     Cuando uso "esta lleno" como frase de entrada
-    Entonces AstroBoard la encuentra
+    Entonces AstroBroadcast la encuentra
 
   @SC0009
   Escenario: Usar una frase que no está en la voz

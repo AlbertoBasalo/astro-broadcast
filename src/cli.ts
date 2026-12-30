@@ -6,15 +6,15 @@ import { version } from "../package.json";
 import { visualsOf } from "./compose.ts";
 import { addPiece, build, createProject, findPiece, openProject, pieces } from "./project.ts";
 
-const HELP = `AstroBoard ${version}
+const HELP = `AstroBroadcast ${version}
 
-  astroboard nuevo video <nombre>   crea un proyecto con un solo vídeo
-  astroboard nuevo curso <nombre>   crea un proyecto para varias piezas
-  astroboard pieza <nombre>         añade una pieza al curso
-  astroboard lista                  muestra las piezas del proyecto
-  astroboard ver [pieza]            abre la vista previa en el navegador
-  astroboard comprobar [pieza]      busca errores de montaje, textos cortados y contraste
-  astroboard generar [pieza]        crea el vídeo en videos/
+  astrobroadcast nuevo video <nombre>   crea un proyecto con un solo vídeo
+  astrobroadcast nuevo curso <nombre>   crea un proyecto para varias piezas
+  astrobroadcast pieza <nombre>         añade una pieza al curso
+  astrobroadcast lista                  muestra las piezas del proyecto
+  astrobroadcast ver [pieza]            abre la vista previa en el navegador
+  astrobroadcast comprobar [pieza]      busca errores de montaje, textos cortados y contraste
+  astrobroadcast generar [pieza]        crea el vídeo en videos/
 
   --bloques B5,B6   limita el vídeo a esos bloques
   --subtitulos      añade los subtítulos al vídeo`;
@@ -39,17 +39,17 @@ async function main() {
   if (!command || values.ayuda) return console.log(HELP);
 
   if (command === "nuevo") {
-    if ((first !== "video" && first !== "curso") || !second) throw new Error("Uso: astroboard nuevo video|curso <nombre>");
+    if ((first !== "video" && first !== "curso") || !second) throw new Error("Uso: astrobroadcast nuevo video|curso <nombre>");
     return console.log(`Creado ${relative(here, createProject(here, first, second))}`);
   }
   if (!["pieza", "lista", "ver", "comprobar", "generar"].includes(command)) throw new Error(`No existe la orden "${command}"\n\n${HELP}`);
 
   const project = openProject(here);
   if (project.version !== version)
-    console.warn(`Aviso: el proyecto usa AstroBoard ${project.version} y tienes la ${version}. Revisa el resultado y actualiza proyecto.json.`);
+    console.warn(`Aviso: el proyecto usa AstroBroadcast ${project.version} y tienes la ${version}. Revisa el resultado y actualiza proyecto.json.`);
   if (command === "lista") return console.log(pieces(project).join("\n") || "Sin piezas");
   if (command === "pieza") {
-    if (!first) throw new Error("Uso: astroboard pieza <nombre>");
+    if (!first) throw new Error("Uso: astrobroadcast pieza <nombre>");
     return console.log(`Creada ${relative(here, addPiece(project, first))}`);
   }
 

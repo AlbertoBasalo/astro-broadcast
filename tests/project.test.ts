@@ -6,14 +6,14 @@ import { addPiece, build, createProject, findPiece, openProject, pieces } from "
 import { loadTheme } from "../src/theme.ts";
 
 let home: string;
-beforeEach(() => { home = mkdtempSync(join(tmpdir(), "astroboard-")); });
+beforeEach(() => { home = mkdtempSync(join(tmpdir(), "astrobroadcast-")); });
 afterEach(() => rmSync(home, { recursive: true, force: true }));
 
 test("SC0001 crea un vídeo que se puede montar", () => {
   const dir = createProject(home, "video", "piloto");
   const result = build(openProject(dir), findPiece(openProject(dir), dir));
   expect(result.source).toBe("estimado");
-  expect(existsSync(join(dir, ".astroboard/piloto/index.html"))).toBe(true);
+  expect(existsSync(join(dir, ".astrobroadcast/piloto/index.html"))).toBe(true);
 });
 test("SC0002 crea un curso y ordena sus piezas", () => {
   const dir = createProject(home, "curso", "curso-sdd"), project = openProject(dir);
@@ -28,6 +28,15 @@ test("SC0004 no sobrescribe un proyecto ni una pieza", () => {
   expect(() => createProject(home, "video", "curso")).toThrow("Ya existe");
   expect(() => addPiece(project, "uno")).toThrow("Ya existe");
   expect(() => addPiece(project, "../fuera")).toThrow("solo admite");
+});
+test("SC0031 monta un proyecto creado como AstroBoard sin cambiar sus archivos", () => {
+  const dir = createProject(home, "video", "anterior"), file = join(dir, "proyecto.json");
+  writeFileSync(file, '{"name":"anterior","astroboard":"0.1.0-beta.1"}');
+  const project = openProject(dir);
+  expect(project.version).toBe("0.1.0-beta.1");
+  expect(build(project, dir).out).toBe(join(dir, ".astroboard", "anterior"));
+  expect(existsSync(join(dir, ".astrobroadcast"))).toBe(false);
+  expect(readFileSync(file, "utf8")).toBe('{"name":"anterior","astroboard":"0.1.0-beta.1"}');
 });
 test("SC0011 aplica el tema del proyecto", () => {
   const dir = createProject(home, "video", "marca");

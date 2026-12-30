@@ -1,4 +1,4 @@
-# AstroBoard — Glosario
+# AstroBroadcast — Glosario
 
 > Un solo nombre para cada parte de un proyecto. Volver al [Brief](product.brief.md#dominio).
 
@@ -13,4 +13,4 @@
 - **Plano** (`layout`) — Posición del presentador. `completo` ocupa la pantalla y `recuadro` lo reduce abajo a la derecha.
 - **Toma** — Vídeo ya cortado y su SRT, en `toma/`.
 - **Tema** — Colores y tipografías. El del proyecto está en `tema.json`.
-- **Montaje** — Composición de HyperFrames que se genera en `.astroboard/`.
+- **Montaje** — Composición de HyperFrames que se genera en `.astrobroadcast/`.

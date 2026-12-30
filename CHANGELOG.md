@@ -1,8 +1,13 @@
-# AstroBoard — Historial de cambios
+# AstroBroadcast — Historial de cambios
 
-> Novedades para quien produce vídeos con AstroBoard.
+> Novedades para quien produce vídeos con AstroBroadcast.
 
 ## Sin publicar
+
+### Cambios
+
+- AstroBoard se llama ahora AstroBroadcast. La orden nueva es `astrobroadcast`.
+- La orden `astroboard` y los proyectos ya creados siguen funcionando sin cambios.
 
 ### Novedades
 
@@ -17,8 +22,8 @@
 
 ### Correcciones
 
-- AstroBoard lee los archivos guardados en Windows con la marca BOM.
-- `astroboard comprobar` muestra siempre el informe.
+- AstroBroadcast lee los archivos guardados en Windows con la marca BOM.
+- `astrobroadcast comprobar` muestra siempre el informe.
 - Los títulos y los subtítulos de dos líneas no dejan una palabra sola.
 
 ## 0.1.0-beta.1 · 2026-12-22

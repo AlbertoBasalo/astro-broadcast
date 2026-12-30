@@ -1,11 +1,11 @@
 ---
 version: alpha
-name: "AstroBoard"
+name: "AstroBroadcast"
 description: "Aspecto de los vídeos con la identidad 2027 de Alberto Basalo."
 aiddbot:
   id: design-system
   type: design-system
-  title: "AstroBoard — Sistema de diseño"
+  title: "AstroBroadcast — Sistema de diseño"
   status: active
 colors:
   surface: "#0F172A"
@@ -13,7 +13,7 @@ colors:
   accent: "#34D399"
 ---
 
-# AstroBoard — Sistema de diseño
+# AstroBroadcast — Sistema de diseño
 
 > Los vídeos usan la identidad 2027 de Alberto Basalo, salvo que el proyecto defina otra marca.
 

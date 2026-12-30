@@ -8,13 +8,13 @@ Característica: Crear proyectos de vídeo
 
   @SC0001
   Escenario: Crear un vídeo suelto
-    Cuando ejecuto "astroboard nuevo video piloto"
+    Cuando ejecuto "astrobroadcast nuevo video piloto"
     Entonces se crea la carpeta "piloto" con un guion de ejemplo
     Y puedo ver su montaje sin añadir nada más
 
   @SC0002
   Escenario: Crear un curso con varias piezas
-    Dado un curso creado con "astroboard nuevo curso"
+    Dado un curso creado con "astrobroadcast nuevo curso"
     Cuando añado las piezas "1.10-fin", "1.2-openspec" y "1.1-sdd"
     Entonces la lista las muestra en orden numérico
     Y puedo generar una pieza desde su carpeta sin escribir su nombre
@@ -34,7 +34,14 @@ Característica: Crear proyectos de vídeo
 
   @SC0014
   Escenario: Abrir un proyecto de otra versión
-    Dado un proyecto creado con otra versión de AstroBoard
+    Dado un proyecto creado con otra versión de AstroBroadcast
     Cuando ejecuto una orden sobre él
     Entonces veo un aviso con las dos versiones
     Y la orden continúa
+
+  @SC0031
+  Escenario: Abrir un proyecto creado como AstroBoard
+    Dado un proyecto cuyo "proyecto.json" usa la clave "astroboard"
+    Cuando preparo su montaje
+    Entonces el montaje queda en ".astroboard", la carpeta que su Git ya ignora
+    Y los archivos del proyecto no cambian

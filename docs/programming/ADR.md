@@ -1,6 +1,6 @@
-# AstroBoard — Decisiones de arquitectura
+# AstroBroadcast — Decisiones de arquitectura
 
-> Cada registro explica una decisión técnica de AstroBoard.
+> Cada registro explica una decisión técnica de AstroBroadcast.
 
 Lee el [Blueprint](programming.blueprint.md) para conocer la tecnología.
 
@@ -8,7 +8,7 @@ Lee el [Blueprint](programming.blueprint.md) para conocer la tecnología.
 
 **Contexto** El prototipo guardaba el código y todas las producciones en un mismo repositorio.
 
-**Decisión** AstroBoard se instala una vez y abre muchos proyectos. Cada vídeo o curso tiene su carpeta y su repositorio.
+**Decisión** AstroBroadcast se instala una vez y abre muchos proyectos. Cada vídeo o curso tiene su carpeta y su repositorio.
 
 **Motivo** El contenido de un cliente debe quedar fuera de este repositorio.
 
@@ -32,7 +32,7 @@ Lee el [Blueprint](programming.blueprint.md) para conocer la tecnología.
 
 **Motivo** Con Bun en Windows, el proceso que HyperFrames reutiliza en `check` perdía el informe una de cada dos veces.
 
-**Consecuencia** Al actualizarlo, repite `astroboard comprobar` varias veces seguidas y confirma que siempre muestra el informe.
+**Consecuencia** Al actualizarlo, repite `astrobroadcast comprobar` varias veces seguidas y confirma que siempre muestra el informe.
 
 ## ADR 4 · Alinear el guion con la voz
 
@@ -42,7 +42,7 @@ Lee el [Blueprint](programming.blueprint.md) para conocer la tecnología.
 
 **Motivo** Las animaciones siguen a la voz aunque cambien algunas frases.
 
-**Consecuencia** AstroBoard no transcribe ni corta la toma. Necesita un SRT de la toma ya cortada.
+**Consecuencia** AstroBroadcast no transcribe ni corta la toma. Necesita un SRT de la toma ya cortada.
 
 ## ADR 5 · No heredar la marca de Alberto en la de un cliente
 
@@ -68,7 +68,7 @@ El primero empieza con el bloque. Cada uno de los siguientes lleva su propia `cu
 ]
 ```
 
-AstroBoard avisa si falta una `cue` o si las frases no siguen el orden de la voz. También avisa si un elemento usa una frase que se dice cuando se ve otro visual.
+AstroBroadcast avisa si falta una `cue` o si las frases no siguen el orden de la voz. También avisa si un elemento usa una frase que se dice cuando se ve otro visual.
 
 **Motivo** No hay que adaptar las plantillas a menos espacio y el texto conserva su tamaño. Los proyectos actuales siguen funcionando sin cambios.
 Cambiar de plano dentro de un bloque también servirá para las demos de pantalla.
@@ -89,7 +89,7 @@ En una demo, Alberto habla mientras graba e improvisa. Solo dice unas pocas fras
 
 **Decisión**
 
-- **Toma** — Filmora exporta un solo vídeo, con la pantalla y el recuadro de Alberto ya colocado abajo a la derecha. AstroBoard no lo mueve.
+- **Toma** — Filmora exporta un solo vídeo, con la pantalla y el recuadro de Alberto ya colocado abajo a la derecha. AstroBroadcast no lo mueve.
 - **Tipo** — La cabecera de `guion.md` indica `tipo: demo`. Sin ella, la pieza es una explicación, como ahora.
 - **Guion** — Cada bloque es un paso. Su voz contiene solo las frases clave.
 - **Efectos** — Dos plantillas nuevas: una resalta una zona y oscurece el resto, y otra muestra un rótulo corto. No tapan el recuadro.
@@ -99,7 +99,7 @@ En una demo, Alberto habla mientras graba e improvisa. Solo dice unas pocas fras
 - **Fuera** — No hay zoom ni esperas aceleradas. Las esperas se cortan en Filmora.
 
 **Sincronización** Las demos no pueden usar la alineación del ADR 4. En una simulación con 300 palabras improvisadas antes de cada frase, situó mal 92 de 200 frases formadas por palabras comunes. Si cambiaba la primera palabra, fallaron las 100.
-En una demo, AstroBoard buscará cada frase como un grupo compacto de palabras y en el orden del guion. En la misma simulación situó bien todas las frases dichas, también con una palabra cambiada.
+En una demo, AstroBroadcast buscará cada frase como un grupo compacto de palabras y en el orden del guion. En la misma simulación situó bien todas las frases dichas, también con una palabra cambiada.
 Las frases que coincidan menos del 70 % mostrarán "REVISAR". En la simulación, todas las frases no dichas dieron ese aviso.
 
 **Motivo** Alberto necesita poco en las demos. Un vídeo ya compuesto evita sincronizar dos archivos.
@@ -112,3 +112,13 @@ Las frases que coincidan menos del 70 % mostrarán "REVISAR". En la simulación,
 **Consecuencia** Cambian el formato de proyecto y la sincronización, así que sigue la ruta Contrato. Si el recuadro queda mal colocado, hay que exportar de nuevo desde Filmora.
 
 **Por comprobar** La búsqueda con una demo y un SRT reales de Filmora, y el tamaño exacto del recuadro.
+
+## ADR 8 · Cambiar el nombre a AstroBroadcast
+
+**Contexto** El programa se llamaba AstroBoard. Alberto reserva el término Board para otro producto.
+
+**Decisión** El programa, la orden y el repositorio se llaman AstroBroadcast. Los proyectos nuevos usan la clave `astrobroadcast` y la carpeta `.astrobroadcast/`. La orden `astroboard` y los proyectos anteriores siguen funcionando.
+
+**Motivo** El formato de proyecto es un contrato (ADR 1). Un proyecto anterior solo ignora `.astroboard/` en Git, así que su montaje sigue en esa carpeta.
+
+**Consecuencia** Para pasar un proyecto al nombre nuevo, cambia a la vez la clave de `proyecto.json` y la carpeta en `.gitignore`. La compatibilidad se retira cuando no queden proyectos anteriores. Los documentos históricos conservan el nombre antiguo.

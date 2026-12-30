@@ -1,6 +1,6 @@
-# AstroBoard — Playbook
+# AstroBroadcast — Playbook
 
-> Cambia y publica AstroBoard de forma que cada cambio tenga un motivo y una prueba.
+> Cambia y publica AstroBroadcast de forma que cada cambio tenga un motivo y una prueba.
 
 Un cambio está hecho cuando cumple la [lista de Hecho](../../AGENTS.md#hecho).
 
@@ -32,7 +32,7 @@ Pide permiso a Alberto antes de subir a GitHub.
 1. Cambia la versión en `package.json`.
 2. Pasa los cambios de "Sin publicar" a la nueva versión en el [historial](../../CHANGELOG.md).
 3. Crea el tag, por ejemplo `v0.1.0`.
-4. Comprueba que `astroboard --version` responde con la nueva versión desde otra carpeta.
+4. Comprueba que `astrobroadcast --version` responde con la nueva versión desde otra carpeta.
 
 ## Trabajo abierto
 
