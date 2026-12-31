@@ -1,4 +1,4 @@
-# AstroBroadcast — Board
+# AstroBroadcast — Estado
 
 > Quién hace qué ahora. Es el estado actual y no una historia. [AGENTS](AGENTS.md#seguimiento) explica cómo mantenerlo.
 

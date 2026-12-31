@@ -36,7 +36,7 @@ AstroBroadcast es el programa. Cada vídeo o curso es un proyecto aparte, en su 
 
 ### Documentos útiles
 
-- [BOARD](BOARD.md): quién hace qué ahora, personas y agentes. Si tu nombre está en QUESTION, el trabajo te espera.
+- [STATUS](STATUS.md): quién hace qué ahora, personas y agentes. Si tu nombre está en QUESTION, el trabajo te espera.
 - [AGENTS](AGENTS.md): el [producto](AGENTS.md#producto), la [tecnología](AGENTS.md#programación) y [cómo hacemos un cambio](AGENTS.md#proceso).
 - [DESIGN](docs/product/DESIGN.md): el aspecto de los vídeos.
 

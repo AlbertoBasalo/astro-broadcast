@@ -109,7 +109,7 @@ flowchart LR
 ### Seguimiento
 
 - **[ROADMAP](ROADMAP.md):** qué queremos. Solo Alberto aprueba un cambio en los objetivos.
-- **[BOARD](BOARD.md):** quién hace qué ahora. Léelo al empezar. Actualízalo al terminar un paso, si no puedes continuar y cuando una persona deba decidir.
-- **Elementos de BOARD:** una línea cada uno, `` `@nombre`: tarea ``, y un máximo de 10 por sección. Cambia solo los tuyos. Para delegar una tarea, añádela a NEXT.
+- **[STATUS](STATUS.md):** quién hace qué ahora. Léelo al empezar. Actualízalo al terminar un paso, si no puedes continuar y cuando una persona deba decidir.
+- **Elementos de STATUS:** una línea cada uno, `` `@nombre`: tarea ``, y un máximo de 10 por sección. Cambia solo los tuyos. Para delegar una tarea, añádela a NEXT.
 - **[FINDINGS](FINDINGS.md):** fallos, riesgos y deuda que esperan su corrección. Léelo al empezar. Antes de cada versión, revisa el proyecto completo y elige qué corregir. Borra un hallazgo cuando su corrección pase la verificación.
 - **[CHANGELOG](CHANGELOG.md):** qué ha cambiado para quien usa AstroBroadcast. Cuando se cumpla un objetivo, muévelo aquí desde ROADMAP, en el mismo commit.
